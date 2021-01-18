@@ -1,0 +1,1 @@
+[fulfillment retail](https://www.logisfashion.com/es/nuestros-servicios/logistica-retail-fulfillment/)
